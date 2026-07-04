@@ -1,0 +1,6 @@
+mode,decision_agent,calls,agents_touched,capability_coverage,expected_delegations,delegation_percent,response_percent,latency,risk_exposure,quality,score
+star,coordinator,3,4,0.7143,2.2174,73.91,67.58,0.1383,0.165,0.6213,0.5483
+mesh,security,36,7,1.0,24.6528,68.48,63.5,5.625,2.409,0.8723,0.0
+random_group,security,15,7,1.0,8.5129,56.75,61.31,2.1677,1.0615,0.8646,0.489
+mafp,protocol,14,6,1.0,8.9088,63.63,69.35,0.264,0.924,0.8927,0.531
+mafp_cdg,protocol,6,6,1.0,3.5936,59.89,65.6,0.242,0.3795,0.7823,0.6235
